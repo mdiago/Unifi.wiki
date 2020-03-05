@@ -18,7 +18,7 @@ var remesa = new CustomerDirectDebitInitiation()
         BIC = "CCRIES2AXXX",
         IBAN = "ES7731133473172729920181",
     },
-    DirectDebitTransactions = new System.Collections.Generic.List<CustomerDirectDebitInitiationPayment>() 
+    DirectDebitTransactions = new List<CustomerDirectDebitInitiationPayment>() 
     { 
         new CustomerDirectDebitInitiationPayment()
         {
