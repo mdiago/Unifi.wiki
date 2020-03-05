@@ -16,7 +16,7 @@ var remesa = new CustomerDirectDebitInitiation()
         Identification = "ES34000B12959755",
         Name = "IRENE SOLUTIONS SL",
         BIC = "CCRIES2AXXX",
-        IBAN = "ES7731127473172720020181",
+        IBAN = "ES7731133473172729920181",
     },
     DirectDebitTransactions = new System.Collections.Generic.List<CustomerDirectDebitInitiationPayment>() 
     { 
@@ -28,9 +28,9 @@ var remesa = new CustomerDirectDebitInitiation()
             DateOfSignature = DateTime.Now.AddDays(-15), // Fecha de firma
             Debtor = new CustomerDirectDebitInitiationParty()
             {
-                Name = "MISERICORDIA GUTIERREZ FELTRET",
+                Name = "FULANO SOTANO MENGANEZ",
                 BIC = "CCRIES2AXXX",
-                IBAN = "***REMOVED***",
+                IBAN = "ES7331557471252720000599",
             },
             Purpose = "CASH",
             RemittanceInformation = new string[1] { "IRENE SOLUTIONS, S.L , factura  000001" }
@@ -40,7 +40,7 @@ var remesa = new CustomerDirectDebitInitiation()
 
 var xml = remesa.GetXml();
 
-File.WriteAllText(@"C:\Users\usuario\Downloads\R000006.xml", Encoding.UTF8.GetString(xml));
+File.WriteAllText(@"C:\Users\usuario\Downloads\test.xml", Encoding.UTF8.GetString(xml));
 
 ```
 
