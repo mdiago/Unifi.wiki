@@ -5,47 +5,43 @@ Mensaje que el acreedor envía a su entidad ya sea en nombre propio o a través 
 ### Ejemplo de creación de una remesa SEPA
 
 ```C#
-// A incluir:           
-// using AeatModelos;
 
+var remesa = new CustomerDirectDebitInitiation() 
+{
+    MessageIdentification = "00001",
+    CreationDateTime = DateTime.Now, // Fecha creación
+    RequestedExecutionDate = DateTime.Now.AddDays(15), // Fecha abono 
+    Creditor = new CustomerDirectDebitInitiationParty()
+    {
+        Identification = "ES34000B12959755",
+        Name = "IRENE SOLUTIONS SL",
+        BIC = "CCRIES2AXXX",
+        IBAN = "ES7731127473172720020181",
+    },
+    DirectDebitTransactions = new System.Collections.Generic.List<CustomerDirectDebitInitiationPayment>() 
+    { 
+        new CustomerDirectDebitInitiationPayment()
+        {
+            Currency = "EUR",
+            Amount = 181.50m,
+            MandateIdentification = "000000000001",
+            DateOfSignature = DateTime.Now.AddDays(-15), // Fecha de firma
+            Debtor = new CustomerDirectDebitInitiationParty()
+            {
+                Name = "MISERICORDIA GUTIERREZ FELTRET",
+                BIC = "CCRIES2AXXX",
+                IBAN = "***REMOVED***",
+            },
+            Purpose = "CASH",
+            RemittanceInformation = new string[1] { "IRENE SOLUTIONS, S.L , factura  000001" }
+        }
+    }
+};
 
-// EJEMPLO CUMPLIMENTACIÓN DECLARACIÓN MODELO 303.
+var xml = remesa.GetXml();
 
-var taxFormID = "Mod303e19v10_10";
+File.WriteAllText(@"C:\Users\usuario\Downloads\R000006.xml", Encoding.UTF8.GetString(xml));
 
-dynamic modelo = RegistroMod.CrearEmpaquetable(taxFormID,
-    "2019", "2T");
-
-dynamic pagina1 = modelo.Paginas.Empaquetables[0];
-
-pagina1["TipoDeclaracion"].Valor = "U"; // DOMICILIADA
-
-// Iva repercutido 21%
-pagina1["07"].Valor = 8360.16;  // Base
-pagina1["08"].Valor = 21;       // Tipo
-pagina1["09"].Valor = 1755.62;  // Cuota
-
-
-// Iva soportado bienes corrientes
-pagina1["28"].Valor = 797.83;   // Base
-pagina1["29"].Valor = 167.56;   // Cuota
-
-// Iva soportado bienes inversión
-pagina1["30"].Valor = 371.16;   // Base
-pagina1["31"].Valor = 77.94;    // Cuota
-
-pagina1["NIF"].Valor = "19000000L";
-pagina1["Nombre"].Valor = "FULANO";
-pagina1["ApellidosRazonSocial"].Valor = "SOTANEZ MENGANEZ";
-
-var pagina3 = modelo.InsertaPagina(3);
-
-// Cuenta del banco
-pagina3["IBAN"].Valor = "ES8599386297246999218706";
-
-
-File.WriteAllText(@"C:\Users\usuario\Desktop\mod303.test", modelo.AFichero(),
-Encoding.GetEncoding("ISO-8859-1"));
 ```
 
 
