@@ -12,7 +12,7 @@ El panel de Pagos cubre mensajes que comprenden la administración de las cuenta
 
 **Creditor Payment Activation**
 
-* [CustomerDirectDebitInitiation](https://www.irenesolutions.com)
+* [CustomerDirectDebitInitiation](001-CustomerDirectDebitInitiation#customerdirectdebitinitiation)
 
 ### Compensación y liquidación de pagos (pacs, remt, pacs, camt, reda)
 
