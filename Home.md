@@ -1,0 +1,37 @@
+# Universal financial industry message scheme
+
+## Pagos
+
+El panel de Pagos cubre mensajes que comprenden la administración de las cuentas de efectivo, el inicio de pagos, la compensación y liquidación, y la administración de efectivo, etc.
+
+### Administración de cuentas (acmt)
+
+### Iniciación de pagos (pain, camt, remt, reda)
+
+**Creditor Payment Activation**
+
+[CustomerDirectDebitInitiation](https://www.irenesolutions.com)
+
+### Compensación y liquidación de pagos (pacs, remt, pacs, camt, reda)
+
+### Gestión de efectivo (camt, remt, pacs)
+
+### Autoridades Comunicaciones (auth)
+
+## Valores
+
+Mensajes que respaldan el pre-comercio, comercio, post-comercio, compensación y liquidación, gestión de valores, gestión de cuentas de valores, conciliación, servicio de activos, gestión de garantías, etc.
+
+## Servicios comerciales
+
+Mensajes que respaldan la adquisición, los productos y servicios de financiación del comercio, pronósticos, conciliación, contabilidad, información de remesas, etc.
+
+## Tarjetas
+
+Mensajes que respaldan las transacciones con tarjeta entre el aceptante y el adquirente, el adquirente y el emisor, el sistema de venta y el PDI, la administración de terminales, la compensación y liquidación, la recaudación de tarifas, etc.
+
+## FX
+
+Mensajes que respaldan el pre-comercio, comercio, post-comercio, notificación, compensación y liquidación, informes y conciliación de productos FX
+
+
