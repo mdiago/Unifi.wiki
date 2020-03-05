@@ -1,5 +1,7 @@
 # Universal financial industry message scheme
 
+La norma ISO 20022 cubre el conjunto de mensajes utilizados en las transacciones relacionadas con la industria financiera. La biblioteca Unifi, pretende cubrir este conjunto de mensajes, sirviendo de apoyo para la serialización xml de los mismos.
+
 ## Pagos
 
 El panel de Pagos cubre mensajes que comprenden la administración de las cuentas de efectivo, el inicio de pagos, la compensación y liquidación, y la administración de efectivo, etc.
@@ -10,7 +12,7 @@ El panel de Pagos cubre mensajes que comprenden la administración de las cuenta
 
 **Creditor Payment Activation**
 
-[CustomerDirectDebitInitiation](https://www.irenesolutions.com)
+* [CustomerDirectDebitInitiation](https://www.irenesolutions.com)
 
 ### Compensación y liquidación de pagos (pacs, remt, pacs, camt, reda)
 
