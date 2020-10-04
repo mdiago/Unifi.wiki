@@ -1,4 +1,3 @@
-`
 var remesa = new CustomerCreditTransferInitiation()
 {
     MessageIdentification = "00001",
@@ -32,5 +31,3 @@ var remesa = new CustomerCreditTransferInitiation()
 var xml = remesa.GetXml();
 
 File.WriteAllText(@"C:\Users\usuario\Downloads\T000000.xml", Encoding.UTF8.GetString(xml));  
-
-`
