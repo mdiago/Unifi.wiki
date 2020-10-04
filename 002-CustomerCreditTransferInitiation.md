@@ -38,7 +38,7 @@ var remesa = new CustomerCreditTransferInitiation()
 
 var xml = remesa.GetXml();
 
-File.WriteAllText(@"C:\Users\usuario\Downloads\T000000.xml", Encoding.UTF8.GetString(xml));  
+File.WriteAllText(@"C:\Users\usuario\Downloads\transferencias.xml", Encoding.UTF8.GetString(xml));  
 
 ```
 
