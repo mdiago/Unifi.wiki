@@ -1,3 +1,11 @@
+## CustomerCreditTransferInitiation
+
+Mensaje que el deudor envía a su entidad ya sea en nombre propio o a través de un presentador para proceder al pago a uno o varios acreedoresen otra entidad de crédito. 
+
+### Ejemplo de creación de una remesa de Transferencias
+
+```C#
+
 var remesa = new CustomerCreditTransferInitiation()
 {
     MessageIdentification = "00001",
@@ -31,3 +39,8 @@ var remesa = new CustomerCreditTransferInitiation()
 var xml = remesa.GetXml();
 
 File.WriteAllText(@"C:\Users\usuario\Downloads\T000000.xml", Encoding.UTF8.GetString(xml));  
+
+```
+
+
+
